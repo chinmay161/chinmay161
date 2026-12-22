@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-label="15 shipped public repositories across AI agents, full-stack, and systems. 100K candidate profiles ranked in 91.6 seconds offline CPU-only. 138 pytest tests, 45/45 multilingual and 20/20 guardrail evals. Genesis Hackathon Finalist.">
+<style>
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.5s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.18;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+.sh{animation:sh 3.6s ease-in-out infinite}
+@keyframes sh{0%{transform:translateX(-140px)}60%,100%{transform:translateX(180px)}}
+.badge{transform-box:fill-box;transform-origin:50% 100%;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.tw,.sh,.badge{animation:none}}
+</style>
+<defs>
+<linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#22d3ee"/>
+  <stop offset=".5" stop-color="#58a6ff"/>
+  <stop offset="1" stop-color="#a371f7"/>
+</linearGradient>
+<linearGradient id="numGrad" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22d3ee"/>
+  <stop offset="1" stop-color="#58a6ff"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="numclip"><text x="116" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="800">15</text></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="839" height="169" rx="14" fill="#161b22" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="6" height="169" rx="3" fill="url(#accentBar)"/>
+<g class="badge">
+  <path d="M66 44l24 13v26l-24 13-24-13V57z" fill="#0b2733" stroke="url(#accentBar)" stroke-width="2.5"/>
+  <path d="M55 71l7 7 15-16" fill="none" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="52" y="104" width="28" height="6" rx="3" fill="url(#accentBar)" opacity=".85"/>
+</g>
+<path class="tw" d="M98 34l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#22d3ee"/>
+<path class="tw" style="animation-delay:.9s" d="M30 116l1.5 3.5 3.5 1.5-3.5 1.5-1.5 3.5-1.5-3.5-3.5-1.5 3.5-1.5z" fill="#a371f7"/>
+<path class="tw" style="animation-delay:1.6s" d="M102 118l1.2 3 3 1.2-3 1.2-1.2 3-1.2-3-3-1.2 3-1.2z" fill="#f2cc60"/>
+<text x="116" y="104" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="800" fill="url(#numGrad)">15</text>
+<g clip-path="url(#numclip)"><rect class="sh" x="108" y="38" width="68" height="82" fill="url(#shine)"/></g>
+<text x="206" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19.5" font-weight="800" fill="#e6edf3" letter-spacing="1.1">SHIPPED REPOS</text>
+<text x="206" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b949e">AI agents · full-stack · systems</text>
+<text x="206" y="114" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#6e7681">(excl. 2 forks · 9★ across public repos)</text>
+<line x1="454" y1="28" x2="454" y2="142" stroke="#30363d"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <rect x="474" y="28" width="344" height="34" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="492" cy="45" r="5" fill="#3fb950"/>
+  <text x="506" y="50" font-size="13" fill="#e6edf3"><tspan font-weight="700">138 tests</tspan> · 45/45 lang · 20/20 guardrails</text>
+  <rect x="474" y="68" width="344" height="34" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="492" cy="85" r="5" fill="#22d3ee"/>
+  <text x="506" y="90" font-size="13" fill="#e6edf3"><tspan font-weight="700">100K profiles</tspan> ranked in 91.6s (CPU-only)</text>
+  <rect x="474" y="108" width="344" height="34" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="492" cy="125" r="5" fill="#d29922"/>
+  <text x="506" y="130" font-size="13" fill="#e6edf3"><tspan font-weight="700">Genesis Finalist</tspan> · Odoo · Syrus · Redrob v4</text>
+</g>
+</svg>
