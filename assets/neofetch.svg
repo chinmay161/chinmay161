@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-label="chinmay@build-lab system snapshot: MCA candidate specializing in Agentic AI, Computer Vision, and Full-Stack engineering.">
+<defs>
+<linearGradient id="nfGrad" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22d3ee"/>
+  <stop offset=".5" stop-color="#58a6ff"/>
+  <stop offset="1" stop-color="#a78bfa"/>
+</linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="315" rx="16" fill="#0d1117" stroke="#263042" stroke-width="1.2"/>
+<path d="M0.5 42 H1199.5" stroke="#263042"/>
+<circle cx="26" cy="21" r="6" fill="#f85149"/>
+<circle cx="46" cy="21" r="6" fill="#fbbf24"/>
+<circle cx="66" cy="21" r="6" fill="#34d399"/>
+<text x="600" y="26" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b949e">chinmay@build-lab: ~ $ neofetch --portfolio</text>
+
+<rect x="34" y="66" width="228" height="222" rx="14" fill="#111827" stroke="#263042"/>
+<g transform="translate(148 158)">
+  <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" fill="#0b2733" stroke="url(#nfGrad)" stroke-width="3"/>
+  <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="#58a6ff" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text y="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="33" font-weight="800" fill="#f0f6fc" letter-spacing="-1">CW</text>
+  <circle cx="0" cy="-58" r="4" fill="#22d3ee"/>
+  <circle cx="50" cy="-29" r="4" fill="#58a6ff"/>
+  <circle cx="50" cy="29" r="4" fill="#a78bfa"/>
+  <circle cx="0" cy="58" r="4" fill="#34d399"/>
+  <circle cx="-50" cy="29" r="4" fill="#a78bfa"/>
+  <circle cx="-50" cy="-29" r="4" fill="#22d3ee"/>
+</g>
+<text x="148" y="248" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" fill="#22d3ee">@chinmay161</text>
+<text x="148" y="270" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8b949e">17 public · 15 original · 9★</text>
+
+<text x="302" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="17" font-weight="700"><tspan fill="#22d3ee">chinmay</tspan><tspan fill="#f0f6fc">@</tspan><tspan fill="#a78bfa">build-lab</tspan></text>
+<text x="740" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#6e7681">github.com/chinmay161</text>
+<line x1="302" y1="98" x2="1164" y2="98" stroke="#263042" stroke-width="1"/>
+<text x="302" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Degree   </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">MCA (Pursuing)</tspan></text><text x="302" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Focus    </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">Agentic AI · ML · Full-Stack</tspan></text><text x="302" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Flagship </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">OpsPilot · SmartProctor</tspan></text><text x="302" y="202" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Backend  </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">Python · FastAPI · Node · Express</tspan></text><text x="302" y="228" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Frontend </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">React 19 · Next.js 15 · TS · Expo</tspan></text><text x="302" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Base     </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">India (IST) · Remote / Hybrid</tspan></text>
+<line x1="726" y1="112" x2="726" y2="270" stroke="#263042" stroke-dasharray="4 4"/>
+<text x="746" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">AI / RAG </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">LangGraph · Gemini · BM25 + RRF</tspan></text><text x="746" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Vision   </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">YOLOv8 · MediaPipe · OpenCV · CLIP</tspan></text><text x="746" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Data     </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">PostgreSQL · PostGIS · Milvus · Redis</tspan></text><text x="746" y="202" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Infra    </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">Docker · Alembic · GH Actions · Sentry</tspan></text><text x="746" y="228" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Proof    </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">138 tests · 45/45 lang · 20/20 guards</tspan></text><text x="746" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Events   </tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0f6fc">Build w/ AI Top 10 · SIH Win · Genesis</tspan></text>
+<rect x="302" y="278" width="24" height="14" rx="3" fill="#0d1117" stroke="#263042"/><rect x="334" y="278" width="24" height="14" rx="3" fill="#f85149" stroke="#263042"/><rect x="366" y="278" width="24" height="14" rx="3" fill="#34d399" stroke="#263042"/><rect x="398" y="278" width="24" height="14" rx="3" fill="#fbbf24" stroke="#263042"/><rect x="430" y="278" width="24" height="14" rx="3" fill="#58a6ff" stroke="#263042"/><rect x="462" y="278" width="24" height="14" rx="3" fill="#a78bfa" stroke="#263042"/><rect x="494" y="278" width="24" height="14" rx="3" fill="#22d3ee" stroke="#263042"/><rect x="526" y="278" width="24" height="14" rx="3" fill="#f0f6fc" stroke="#263042"/>
+<text x="1164" y="287" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#6e7681">uptime: shipping since Dec 2022</text>
+</svg>

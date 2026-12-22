@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="OpsPilot architecture pipeline from WhatsApp ingest through LangGraph, guardrails, GST PDF quoting, and CRM human-in-the-loop.">
+<style>
+@media (prefers-reduced-motion:reduce){circle{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="1199" height="259" rx="16" fill="#0d1117" stroke="#263042" stroke-width="1.2"/>
+<text x="34" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" fill="#22d3ee" letter-spacing="1.4">OPSPILOT PIPELINE · FASTAPI + LANGGRAPH + NEON POSTGRES + KIPPS.AI</text>
+<text x="1166" y="42" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8b949e">opspilot-382q.onrender.com</text>
+<line x1="34" y1="56" x2="1166" y2="56" stroke="#263042" stroke-width="1"/>
+<line x1="188" y1="132" x2="228" y2="132" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="4 4"/><polygon points="222,127 228,132 222,137" fill="#22d3ee"/><circle r="3" fill="#22d3ee"><animateMotion dur="1.4s" begin="0.00s" repeatCount="indefinite" path="M188,132 L228,132"/></circle><line x1="384" y1="132" x2="424" y2="132" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="4 4"/><polygon points="418,127 424,132 418,137" fill="#22d3ee"/><circle r="3" fill="#22d3ee"><animateMotion dur="1.4s" begin="0.24s" repeatCount="indefinite" path="M384,132 L424,132"/></circle><line x1="580" y1="132" x2="620" y2="132" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="4 4"/><polygon points="614,127 620,132 614,137" fill="#22d3ee"/><circle r="3" fill="#22d3ee"><animateMotion dur="1.4s" begin="0.48s" repeatCount="indefinite" path="M580,132 L620,132"/></circle><line x1="776" y1="132" x2="816" y2="132" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="4 4"/><polygon points="810,127 816,132 810,137" fill="#22d3ee"/><circle r="3" fill="#22d3ee"><animateMotion dur="1.4s" begin="0.72s" repeatCount="indefinite" path="M776,132 L816,132"/></circle><line x1="972" y1="132" x2="1012" y2="132" stroke="#8b949e" stroke-width="1.8" stroke-dasharray="4 4"/><polygon points="1006,127 1012,132 1006,137" fill="#22d3ee"/><circle r="3" fill="#22d3ee"><animateMotion dur="1.4s" begin="0.96s" repeatCount="indefinite" path="M972,132 L1012,132"/></circle>
+
+  <g>
+    <rect x="34" y="80" width="152" height="104" rx="12" fill="#0b2733" stroke="#22d3ee" stroke-width="1.6"/>
+    <text x="110" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="700" fill="#22d3ee" letter-spacing="1.1">01 · INGEST</text>
+    <text x="110" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#f0f6fc">WhatsApp &amp; Web</text>
+    <text x="110" y="159" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#c9d1d9">Phone lock + dedupe</text>
+  </g>
+  <g>
+    <rect x="230" y="80" width="152" height="104" rx="12" fill="#0c2240" stroke="#58a6ff" stroke-width="1.6"/>
+    <text x="306" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="700" fill="#58a6ff" letter-spacing="1.1">02 · SCRIPT</text>
+    <text x="306" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#f0f6fc">5-Bucket Router</text>
+    <text x="306" y="159" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#c9d1d9">en · hi · hi_latn · mr</text>
+  </g>
+  <g>
+    <rect x="426" y="80" width="152" height="104" rx="12" fill="#251a3d" stroke="#a78bfa" stroke-width="1.6"/>
+    <text x="502" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="700" fill="#a78bfa" letter-spacing="1.1">03 · AGENT</text>
+    <text x="502" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#f0f6fc">LangGraph DAG</text>
+    <text x="502" y="159" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#c9d1d9">LiteLLM key failover</text>
+  </g>
+  <g>
+    <rect x="622" y="80" width="152" height="104" rx="12" fill="#2a1f0a" stroke="#fbbf24" stroke-width="1.6"/>
+    <text x="698" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="700" fill="#fbbf24" letter-spacing="1.1">04 · GUARD</text>
+    <text x="698" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#f0f6fc">Python Policy</text>
+    <text x="698" y="159" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#c9d1d9">&gt;10% cap · no fake pay</text>
+  </g>
+  <g>
+    <rect x="818" y="80" width="152" height="104" rx="12" fill="#0f2a1d" stroke="#34d399" stroke-width="1.6"/>
+    <text x="894" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="700" fill="#34d399" letter-spacing="1.1">05 · QUOTE</text>
+    <text x="894" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#f0f6fc">Decimal 18% GST</text>
+    <text x="894" y="159" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#c9d1d9">Signed fpdf2 PDF URL</text>
+  </g>
+  <g>
+    <rect x="1014" y="80" width="152" height="104" rx="12" fill="#0b2733" stroke="#22d3ee" stroke-width="1.6"/>
+    <text x="1090" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.8" font-weight="700" fill="#22d3ee" letter-spacing="1.1">06 · SYNC</text>
+    <text x="1090" y="135" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#f0f6fc">CRM &amp; HITL</text>
+    <text x="1090" y="159" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#c9d1d9">Owner approve / counter</text>
+  </g>
+<rect x="34" y="206" width="1132" height="34" rx="9" fill="#111827" stroke="#263042"/>
+<circle cx="54" cy="223" r="4.5" fill="#34d399"/>
+<text x="68" y="227.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">VERIFIED: <tspan font-weight="700" fill="#34d399">138 pytest passed</tspan> <tspan fill="#6e7681">|</tspan> <tspan font-weight="700" fill="#22d3ee">20/20 adversarial guardrails</tspan> <tspan fill="#6e7681">|</tspan> <tspan font-weight="700" fill="#a78bfa">45/45 multilingual live-LLM eval</tspan> <tspan fill="#6e7681">|</tspan> Google Sheet live catalog</text>
+</svg>
